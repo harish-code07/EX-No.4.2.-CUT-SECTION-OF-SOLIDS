@@ -46,7 +46,8 @@ Click Finish Sketch, then use Revolve. Select the closed profile, choose the ver
 ![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
 
 ## OUTPUT:
-[EXP 4.2 DRAWING.pdf](https://github.com/user-attachments/files/35578409/EXP.4.2.DRAWING.pdf)
+<img width="1182" height="837" alt="image" src="https://github.com/user-attachments/assets/fc111c88-02fa-429c-a585-28de1de3dc71" />
+
 
 
 ## RESULT:
